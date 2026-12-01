@@ -26,9 +26,9 @@
 <rect x="120" y="114.0" width="180.5" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
 <text x="114" y="126.0" text-anchor="end" font-size="11" fill="#111827">run-applescript</text>
 <text x="305.5" y="126.0" font-size="11" fill="#6b7280">106</text>
-<rect x="120" y="136.0" width="163.5" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
+<rect x="120" y="136.0" width="165.2" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
 <text x="114" y="148.0" text-anchor="end" font-size="11" fill="#111827">react</text>
-<text x="288.5" y="148.0" font-size="11" fill="#6b7280">96</text>
+<text x="290.2" y="148.0" font-size="11" fill="#6b7280">97</text>
 <rect x="120" y="158.0" width="139.7" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
 <text x="114" y="170.0" text-anchor="end" font-size="11" fill="#111827">lodash</text>
 <text x="264.7" y="170.0" font-size="11" fill="#6b7280">82</text>
@@ -53,9 +53,9 @@
 <rect x="120" y="312.0" width="74.9" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
 <text x="114" y="324.0" text-anchor="end" font-size="11" fill="#111827">cross-fetch</text>
 <text x="199.9" y="324.0" font-size="11" fill="#6b7280">44</text>
-<rect x="120" y="334.0" width="68.1" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
+<rect x="120" y="334.0" width="73.2" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
 <text x="114" y="346.0" text-anchor="end" font-size="11" fill="#111827">node-html-markdown</text>
-<text x="193.1" y="346.0" font-size="11" fill="#6b7280">40</text>
+<text x="198.2" y="346.0" font-size="11" fill="#6b7280">43</text>
 <rect x="120" y="356.0" width="66.4" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
 <text x="114" y="368.0" text-anchor="end" font-size="11" fill="#111827">got</text>
 <text x="191.4" y="368.0" font-size="11" fill="#6b7280">39</text>

@@ -1,7 +1,7 @@
 # Awesome Raycast
 
 <!-- START UPDATETIME -->
-![Last update](graphics/update-time-536af415fe94f8e7.svg)&nbsp;[![Last Run](https://github.com/j3lte/awesome-raycast/actions/workflows/cron.yml/badge.svg)](https://github.com/j3lte/awesome-raycast/actions/workflows/cron.yml)
+![Last update](graphics/update-time-0e183d6597d4a544.svg)&nbsp;[![Last Run](https://github.com/j3lte/awesome-raycast/actions/workflows/cron.yml/badge.svg)](https://github.com/j3lte/awesome-raycast/actions/workflows/cron.yml)
 <!-- END UPDATETIME -->
 Awesome Raycast is an automated list of all the extensions that are available for [Raycast](https://raycast.com). You can find these in the [Raycast Store](https://www.raycast.com/store) as well.
 
@@ -13,15 +13,15 @@ Awesome Raycast is an automated list of all the extensions that are available fo
 ## Graphs
 
 <div align="center">
-<img src="graphics/graph-packages-growth-536af415fe94f8e7.svg" alt="Packages Growth Over Time" width="98%" /><br />
-<img src="graphics/graph-community-growth-536af415fe94f8e7.svg" alt="Community Growth Over Time" width="98%" /><br />
-<img src="graphics/graph-platform-growth-536af415fe94f8e7.svg" alt="Platform Support Over Time" width="98%" /><br />
-<img src="graphics/graph-package-freshness-536af415fe94f8e7.svg" alt="Package Freshness" width="98%" /><br />
-<img src="graphics/graph-quarterly-updates-536af415fe94f8e7.svg" alt="Packages by Last Updated Quarter" width="98%" /><br />
-<img src="graphics/graph-contributor-distribution-536af415fe94f8e7.svg" alt="Contributor Distribution" width="98%" /><br />
-<img src="graphics/graph-top-dependencies-536af415fe94f8e7.svg" alt="Top Dependencies" width="98%" /><br />
-<img src="graphics/graph-api-versions-536af415fe94f8e7.svg" alt="Top @raycast/api Versions" width="98%" /><br />
-<img src="graphics/graph-platform-distribution-536af415fe94f8e7.svg" alt="Platform Distribution" width="98%" /><br />
+<img src="graphics/graph-packages-growth-0e183d6597d4a544.svg" alt="Packages Growth Over Time" width="98%" /><br />
+<img src="graphics/graph-community-growth-0e183d6597d4a544.svg" alt="Community Growth Over Time" width="98%" /><br />
+<img src="graphics/graph-platform-growth-0e183d6597d4a544.svg" alt="Platform Support Over Time" width="98%" /><br />
+<img src="graphics/graph-package-freshness-0e183d6597d4a544.svg" alt="Package Freshness" width="98%" /><br />
+<img src="graphics/graph-quarterly-updates-0e183d6597d4a544.svg" alt="Packages by Last Updated Quarter" width="98%" /><br />
+<img src="graphics/graph-contributor-distribution-0e183d6597d4a544.svg" alt="Contributor Distribution" width="98%" /><br />
+<img src="graphics/graph-top-dependencies-0e183d6597d4a544.svg" alt="Top Dependencies" width="98%" /><br />
+<img src="graphics/graph-api-versions-0e183d6597d4a544.svg" alt="Top @raycast/api Versions" width="98%" /><br />
+<img src="graphics/graph-platform-distribution-0e183d6597d4a544.svg" alt="Platform Distribution" width="98%" /><br />
 </div>
 <!-- END GRAPHS -->
 
@@ -55,13 +55,13 @@ Awesome Raycast is an automated list of all the extensions that are available fo
 
 <!-- START STATISTICS -->
 
-- **3686** packages in **15** categories, **75** packages use Swift
-- **2469** authors, **1400** contributors (of which **1052** are only contributors, not authors)
-- **12189** total commands (8047 view, 3713 no-view, 429 menu-bar)
-- **2142** AI tools
-- **1187** packages have no platform selected (32.2%, macOS only)
-- **1456** packages have macOS only (39.5%)
-- **1043** packages have Windows (28.3%), of which **45** packages have Windows only (1.22%)
+- **3701** packages in **15** categories, **76** packages use Swift
+- **2474** authors, **1402** contributors (of which **1053** are only contributors, not authors)
+- **12290** total commands (8072 view, 3786 no-view, 432 menu-bar)
+- **2147** AI tools
+- **1187** packages have no platform selected (32.07%, macOS only)
+- **1470** packages have macOS only (39.72%)
+- **1044** packages have Windows (28.21%), of which **45** packages have Windows only (1.22%)
 - Top **10** authors:
   - [xmok](https://raycast.com/xmok) (119)
   - [koinzhang](https://raycast.com/koinzhang) (50)

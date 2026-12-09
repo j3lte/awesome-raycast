@@ -144,7 +144,9 @@ await Deno.writeTextFile(VULNERABILITIES_FILE, JSON.stringify(vulnerabilities));
 
 console.log("[run] Checking dev dependencies for vulnerabilities...");
 const devVulnerabilities = await checkVulnerabilities(devDependencyMap);
-const DEV_VULNERABILITIES_FILE = resolvePath(import.meta.resolve("../data/dev-vulnerabilities.json"));
+const DEV_VULNERABILITIES_FILE = resolvePath(
+  import.meta.resolve("../data/dev-vulnerabilities.json"),
+);
 await Deno.writeTextFile(DEV_VULNERABILITIES_FILE, JSON.stringify(devVulnerabilities));
 
 // Save per-category docs

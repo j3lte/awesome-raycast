@@ -29,6 +29,7 @@
   "exclude": [
     ".github/",
     "README.md",
+    "docs/",
     "data/*.json",
     "graphics/",
     "repo/",

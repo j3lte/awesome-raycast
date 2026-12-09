@@ -121,7 +121,9 @@ export async function checkVulnerabilities(
   for (let i = 0; i < allQueries.length; i += BATCH_SIZE) {
     const batch = allQueries.slice(i, i + BATCH_SIZE);
     console.log(
-      `[vuln] Querying batch ${Math.floor(i / BATCH_SIZE) + 1}/${Math.ceil(allQueries.length / BATCH_SIZE)} (${batch.length} packages)`,
+      `[vuln] Querying batch ${Math.floor(i / BATCH_SIZE) + 1}/${
+        Math.ceil(allQueries.length / BATCH_SIZE)
+      } (${batch.length} packages)`,
     );
 
     const response = await queryBatch(batch.map((b) => b.query));

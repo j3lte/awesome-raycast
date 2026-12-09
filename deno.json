@@ -10,14 +10,14 @@
     "quick-local": "deno task reset-local && deno task run-local-dev"
   },
   "imports": {
-    "@std/dotenv": "jsr:@std/dotenv@^0.225.6",
-    "@std/fs": "jsr:@std/fs@^1.0.23",
-    "@std/path": "jsr:@std/path@^1.1.4",
+    "@std/dotenv": "jsr:@std/dotenv@^0.225.8",
+    "@std/fs": "jsr:@std/fs@^1.0.24",
+    "@std/path": "jsr:@std/path@^1.1.6",
     "@svarta/walk-it": "jsr:@svarta/walk-it@^5.0.1",
     "badge-maker": "npm:badge-maker@^5.0.2",
-    "date-fns": "npm:date-fns@^4.1.0",
-    "nanoid": "npm:nanoid@^5.1.6",
-    "octokit": "npm:octokit@^5.0.5"
+    "date-fns": "npm:date-fns@^4.4.0",
+    "nanoid": "npm:nanoid@^6.0.2",
+    "octokit": "npm:octokit@^5.0.7"
   },
   "fmt": {
     "indentWidth": 2,

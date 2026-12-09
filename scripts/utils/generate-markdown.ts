@@ -40,7 +40,7 @@ export async function generateMarkdown(
         const changelogPath = `${repoPath}${pkg.path}/${changelogName}`;
         try {
           latestUpdate = await parseChangelog(changelogPath);
-        } catch (error) {
+        } catch {
           // ignore, try next name
         }
         if (latestUpdate) break;

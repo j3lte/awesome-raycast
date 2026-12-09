@@ -85,15 +85,17 @@ export async function parsePackage(
   const lockVersions = await readLockfileVersions(lockPath);
 
   if (lockVersions.size > 0) {
-    pkgFile.dependencies = resolveVersions(pkgFile.dependencies, lockVersions);
+    if (pkgFile.dependencies) {
+      pkgFile.dependencies = resolveVersions(pkgFile.dependencies, lockVersions);
+    }
     if (pkgFile.devDependencies) {
       pkgFile.devDependencies = resolveVersions(pkgFile.devDependencies, lockVersions);
     }
   }
 
   // Extract Raycast-specific dependencies
-  pkgFile.raycast = pkgFile.dependencies["@raycast/api"] || null;
-  pkgFile.utils = pkgFile.dependencies["@raycast/utils"] || null;
+  pkgFile.raycast = pkgFile.dependencies?.["@raycast/api"] || null;
+  pkgFile.utils = pkgFile.dependencies?.["@raycast/utils"] || null;
 
   return pkgFile;
 }

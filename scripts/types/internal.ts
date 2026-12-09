@@ -9,8 +9,8 @@ export type Package = {
   author: string;
   owner?: string;
   contributors?: string[];
-  dependencies: Record<string, string>;
-  devDependencies: Record<string, string>;
+  dependencies?: Record<string, string>;
+  devDependencies?: Record<string, string>;
   categories: string[];
   ai: Record<string, unknown>;
   commands?: Array<{ name: string; mode: "view" | "no-view" | "menu-bar" }>;

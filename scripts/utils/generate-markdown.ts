@@ -63,7 +63,7 @@ export async function generateMarkdown(
         hasAi: false,
         hasTools: false,
         deps: { ...pkg.dependencies },
-        dev_deps: pkg.devDependencies,
+        dev_deps: { ...pkg.devDependencies },
         latestUpdate,
       };
 

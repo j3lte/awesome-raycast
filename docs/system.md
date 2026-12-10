@@ -1,6 +1,6 @@
 # System
 
-![Last update](../graphics/update-time-7213da117e349115.svg) — [← awesome-raycast](https://github.com/j3lte/awesome-raycast)
+![Last update](../graphics/update-time-7108eace2b30200a.svg) — [← awesome-raycast](https://github.com/j3lte/awesome-raycast)
 
 - **[Adobe Cache Cleaner](https://raycast.com/dimik/adobe-cache-cleaner)** - Find and purge Adobe caches like the After Effects disk cache, media cache and Photoshop scratch files, with sizes per app. [`@dimik`](https://raycast.com/dimik) [`issues`](https://github.com/raycast/extensions/issues?q=sort:updated-desc+state:open+label:%22extension:+adobe-cache-cleaner%22)/[`PR`](https://github.com/raycast/extensions/pulls?q=sort:updated-desc+is:pr+is:open+label:%22extension:+adobe-cache-cleaner%22) [`code`](https://github.com/raycast/extensions/tree/main/extensions/adobe-cache-cleaner) `api@2.13.1` `utils@2.3.3` `Last updated: 2026-11-27`
 - **[Amphetamine](https://raycast.com/gstvds/amphetamine)** - Start and end Amphetamine sessions to keep your Mac awake, set a duration or end time, and check remaining session time. [`@gstvds`](https://raycast.com/gstvds) [`issues`](https://github.com/raycast/extensions/issues?q=sort:updated-desc+state:open+label:%22extension:+amphetamine%22)/[`PR`](https://github.com/raycast/extensions/pulls?q=sort:updated-desc+is:pr+is:open+label:%22extension:+amphetamine%22) [`code`](https://github.com/raycast/extensions/tree/main/extensions/amphetamine) `api@1.104.25` `Last updated: 2026-08-27`

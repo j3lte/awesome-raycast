@@ -1,6 +1,6 @@
 # News
 
-![Last update](../graphics/update-time-7213da117e349115.svg) — [← awesome-raycast](https://github.com/j3lte/awesome-raycast)
+![Last update](../graphics/update-time-7108eace2b30200a.svg) — [← awesome-raycast](https://github.com/j3lte/awesome-raycast)
 
 - **[4PDA](https://raycast.com/ooodnakov/4pda)** - Search 4PDA forums, browse topics and subforums, read tech news and DevDB specs, and manage favorites, mentions, and QMS messages. [`@ooodnakov`](https://raycast.com/ooodnakov) [`issues`](https://github.com/raycast/extensions/issues?q=sort:updated-desc+state:open+label:%22extension:+4pda%22)/[`PR`](https://github.com/raycast/extensions/pulls?q=sort:updated-desc+is:pr+is:open+label:%22extension:+4pda%22) [`code`](https://github.com/raycast/extensions/tree/main/extensions/4pda) `api@2.14.1` `utils@2.3.3` `+Windows` `Last updated: 2026-12-04`
 - **[Android Weekly](https://raycast.com/mibrahimdev/android-weekly)** - Browse Android Weekly newsletter issues and read the latest Android development articles. [`@mibrahimdev`](https://raycast.com/mibrahimdev) [`issues`](https://github.com/raycast/extensions/issues?q=sort:updated-desc+state:open+label:%22extension:+android-weekly%22)/[`PR`](https://github.com/raycast/extensions/pulls?q=sort:updated-desc+is:pr+is:open+label:%22extension:+android-weekly%22) [`code`](https://github.com/raycast/extensions/tree/main/extensions/android-weekly) `api@1.104.25` `Last updated: 2026-09-14`

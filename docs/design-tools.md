@@ -1,6 +1,6 @@
 # Design Tools
 
-![Last update](../graphics/update-time-7213da117e349115.svg) — [← awesome-raycast](https://github.com/j3lte/awesome-raycast)
+![Last update](../graphics/update-time-7108eace2b30200a.svg) — [← awesome-raycast](https://github.com/j3lte/awesome-raycast)
 
 - **[8 Divide](https://raycast.com/pkliem/8-divide)** - Round a selected number up or down to the nearest multiple of 8 and paste it, for 8-point grid sizing in Figma and other design tools. [`@pkliem`](https://raycast.com/pkliem) [`issues`](https://github.com/raycast/extensions/issues?q=sort:updated-desc+state:open+label:%22extension:+8-divide%22)/[`PR`](https://github.com/raycast/extensions/pulls?q=sort:updated-desc+is:pr+is:open+label:%22extension:+8-divide%22) [`code`](https://github.com/raycast/extensions/tree/main/extensions/8-divide) `api@1.79.1` `Last updated: 2024-11-20`
 - **[Affinity](https://raycast.com/itsdanielsultan/affinity)** - Find your Affinity files and inspect open documents and layers through Affinity’s local MCP server. [`@itsdanielsultan`](https://raycast.com/itsdanielsultan) [`issues`](https://github.com/raycast/extensions/issues?q=sort:updated-desc+state:open+label:%22extension:+affinity%22)/[`PR`](https://github.com/raycast/extensions/pulls?q=sort:updated-desc+is:pr+is:open+label:%22extension:+affinity%22) [`code`](https://github.com/raycast/extensions/tree/main/extensions/affinity) `api@2.7.3` `utils@2.3.3` `Last updated: 2026-12-06`

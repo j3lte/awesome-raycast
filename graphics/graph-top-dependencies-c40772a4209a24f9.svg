@@ -26,12 +26,12 @@
 <rect x="120" y="114.0" width="179.8" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
 <text x="114" y="126.0" text-anchor="end" font-size="11" fill="#111827">run-applescript</text>
 <text x="304.8" y="126.0" font-size="11" fill="#6b7280">105</text>
-<rect x="120" y="136.0" width="171.3" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
+<rect x="120" y="136.0" width="173.0" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
 <text x="114" y="148.0" text-anchor="end" font-size="11" fill="#111827">react</text>
-<text x="296.3" y="148.0" font-size="11" fill="#6b7280">100</text>
-<rect x="120" y="158.0" width="147.3" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
+<text x="298.0" y="148.0" font-size="11" fill="#6b7280">101</text>
+<rect x="120" y="158.0" width="149.0" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
 <text x="114" y="170.0" text-anchor="end" font-size="11" fill="#111827">zod</text>
-<text x="272.3" y="170.0" font-size="11" fill="#6b7280">86</text>
+<text x="274.0" y="170.0" font-size="11" fill="#6b7280">87</text>
 <rect x="120" y="180.0" width="140.4" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
 <text x="114" y="192.0" text-anchor="end" font-size="11" fill="#111827">lodash</text>
 <text x="265.4" y="192.0" font-size="11" fill="#6b7280">82</text>
@@ -41,9 +41,9 @@
 <rect x="120" y="224.0" width="106.2" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
 <text x="114" y="236.0" text-anchor="end" font-size="11" fill="#111827">dayjs</text>
 <text x="231.2" y="236.0" font-size="11" fill="#6b7280">62</text>
-<rect x="120" y="246.0" width="92.5" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
+<rect x="120" y="246.0" width="94.2" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
 <text x="114" y="258.0" text-anchor="end" font-size="11" fill="#111827">fuse.js</text>
-<text x="217.5" y="258.0" font-size="11" fill="#6b7280">54</text>
+<text x="219.2" y="258.0" font-size="11" fill="#6b7280">55</text>
 <rect x="120" y="268.0" width="90.8" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
 <text x="114" y="280.0" text-anchor="end" font-size="11" fill="#111827">nanoid</text>
 <text x="215.8" y="280.0" font-size="11" fill="#6b7280">53</text>

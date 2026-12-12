@@ -2,26 +2,26 @@
 <defs><style>text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }</style></defs>
 <rect width="800" height="400" fill="#ffffff" rx="12"/>
 <text x="400" y="26" text-anchor="middle" font-size="15" font-weight="600" fill="#111827">Contributor Distribution</text>
-<path d="M 220.00 60.00 A 140 140 0 1 1 87.99 246.62 L 138.91 228.64 A 86 86 0 1 0 220.00 114.00 Z" fill="#4F8EF7"/>
-<path d="M 87.99 246.62 A 140 140 0 0 1 109.50 114.04 L 152.12 147.19 A 86 86 0 0 0 138.91 228.64 Z" fill="#34C759"/>
-<path d="M 109.50 114.04 A 140 140 0 0 1 149.92 78.80 L 176.95 125.55 A 86 86 0 0 0 152.12 147.19 Z" fill="#BF5AF2"/>
-<path d="M 149.92 78.80 A 140 140 0 0 1 171.48 68.68 L 190.19 119.33 A 86 86 0 0 0 176.95 125.55 Z" fill="#FF9F0A"/>
-<path d="M 171.48 68.68 A 140 140 0 0 1 220.00 60.00 L 220.00 114.00 A 86 86 0 0 0 190.19 119.33 Z" fill="#FF6363"/>
-<text x="220" y="190" text-anchor="middle" font-size="28" font-weight="700" fill="#111827">3,799</text>
+<path d="M 220.00 60.00 A 140 140 0 1 1 88.12 246.98 L 138.99 228.86 A 86 86 0 1 0 220.00 114.00 Z" fill="#4F8EF7"/>
+<path d="M 88.12 246.98 A 140 140 0 0 1 109.44 114.11 L 152.09 147.24 A 86 86 0 0 0 138.99 228.86 Z" fill="#34C759"/>
+<path d="M 109.44 114.11 A 140 140 0 0 1 150.10 78.70 L 177.06 125.49 A 86 86 0 0 0 152.09 147.24 Z" fill="#BF5AF2"/>
+<path d="M 150.10 78.70 A 140 140 0 0 1 171.18 68.79 L 190.01 119.40 A 86 86 0 0 0 177.06 125.49 Z" fill="#FF9F0A"/>
+<path d="M 171.18 68.79 A 140 140 0 0 1 220.00 60.00 L 220.00 114.00 A 86 86 0 0 0 190.01 119.40 Z" fill="#FF6363"/>
+<text x="220" y="190" text-anchor="middle" font-size="28" font-weight="700" fill="#111827">3,810</text>
 <text x="220" y="214" text-anchor="middle" font-size="12" fill="#6b7280">extensions</text>
 <rect x="430" y="80" width="14" height="14" fill="#4F8EF7" rx="3"/>
 <text x="450" y="91" font-size="13" font-weight="500" fill="#111827">Only author</text>
-<text x="450" y="107" font-size="11" fill="#6b7280">2,644 (69.6%)</text>
+<text x="450" y="107" font-size="11" fill="#6b7280">2,650 (69.6%)</text>
 <rect x="430" y="132" width="14" height="14" fill="#34C759" rx="3"/>
 <text x="450" y="143" font-size="13" font-weight="500" fill="#111827">1 contributor</text>
-<text x="450" y="159" font-size="11" fill="#6b7280">605 (15.9%)</text>
+<text x="450" y="159" font-size="11" fill="#6b7280">608 (16.0%)</text>
 <rect x="430" y="184" width="14" height="14" fill="#BF5AF2" rx="3"/>
 <text x="450" y="195" font-size="13" font-weight="500" fill="#111827">2 contributors</text>
-<text x="450" y="211" font-size="11" fill="#6b7280">233 (6.1%)</text>
+<text x="450" y="211" font-size="11" fill="#6b7280">235 (6.2%)</text>
 <rect x="430" y="236" width="14" height="14" fill="#FF9F0A" rx="3"/>
 <text x="450" y="247" font-size="13" font-weight="500" fill="#111827">3 contributors</text>
-<text x="450" y="263" font-size="11" fill="#6b7280">103 (2.7%)</text>
+<text x="450" y="263" font-size="11" fill="#6b7280">101 (2.7%)</text>
 <rect x="430" y="288" width="14" height="14" fill="#FF6363" rx="3"/>
 <text x="450" y="299" font-size="13" font-weight="500" fill="#111827">4+ contributors</text>
-<text x="450" y="315" font-size="11" fill="#6b7280">214 (5.6%)</text>
+<text x="450" y="315" font-size="11" fill="#6b7280">216 (5.7%)</text>
 </svg>

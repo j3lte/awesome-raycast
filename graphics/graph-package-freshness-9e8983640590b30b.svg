@@ -2,25 +2,25 @@
 <defs><style>text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }</style></defs>
 <rect width="800" height="400" fill="#ffffff" rx="12"/>
 <text x="400" y="26" text-anchor="middle" font-size="15" font-weight="600" fill="#111827">Package Freshness</text>
-<path d="M 220.00 60.00 A 140 140 0 0 1 348.21 256.23 L 298.76 234.54 A 86 86 0 0 0 220.00 114.00 Z" fill="#34C759"/>
-<path d="M 348.21 256.23 A 140 140 0 0 1 277.88 327.48 L 255.55 278.31 A 86 86 0 0 0 298.76 234.54 Z" fill="#4F8EF7"/>
-<path d="M 277.88 327.48 A 140 140 0 0 1 128.20 305.70 L 163.61 264.93 A 86 86 0 0 0 255.55 278.31 Z" fill="#FF9F0A"/>
-<path d="M 128.20 305.70 A 140 140 0 0 1 219.10 60.00 L 219.44 114.00 A 86 86 0 0 0 163.61 264.93 Z" fill="#FF6363"/>
-<path d="M 219.10 60.00 A 140 140 0 0 1 220.00 60.00 L 220.00 114.00 A 86 86 0 0 0 219.44 114.00 Z" fill="#e5e7eb"/>
-<text x="220" y="190" text-anchor="middle" font-size="28" font-weight="700" fill="#111827">3,892</text>
+<path d="M 220.00 60.00 A 140 140 0 0 1 347.33 258.20 L 298.22 235.75 A 86 86 0 0 0 220.00 114.00 Z" fill="#34C759"/>
+<path d="M 347.33 258.20 A 140 140 0 0 1 276.92 327.91 L 254.97 278.57 A 86 86 0 0 0 298.22 235.75 Z" fill="#4F8EF7"/>
+<path d="M 276.92 327.91 A 140 140 0 0 1 126.75 304.42 L 162.72 264.15 A 86 86 0 0 0 254.97 278.57 Z" fill="#FF9F0A"/>
+<path d="M 126.75 304.42 A 140 140 0 0 1 219.10 60.00 L 219.45 114.00 A 86 86 0 0 0 162.72 264.15 Z" fill="#FF6363"/>
+<path d="M 219.10 60.00 A 140 140 0 0 1 220.00 60.00 L 220.00 114.00 A 86 86 0 0 0 219.45 114.00 Z" fill="#e5e7eb"/>
+<text x="220" y="190" text-anchor="middle" font-size="28" font-weight="700" fill="#111827">3,909</text>
 <text x="220" y="214" text-anchor="middle" font-size="12" fill="#6b7280">extensions</text>
 <rect x="430" y="80" width="14" height="14" fill="#34C759" rx="3"/>
 <text x="450" y="91" font-size="13" font-weight="500" fill="#111827">&lt;3 months</text>
-<text x="450" y="107" font-size="11" fill="#6b7280">1,229 (31.6%)</text>
+<text x="450" y="107" font-size="11" fill="#6b7280">1,244 (31.8%)</text>
 <rect x="430" y="132" width="14" height="14" fill="#4F8EF7" rx="3"/>
 <text x="450" y="143" font-size="13" font-weight="500" fill="#111827">3–6 months</text>
-<text x="450" y="159" font-size="11" fill="#6b7280">453 (11.6%)</text>
+<text x="450" y="159" font-size="11" fill="#6b7280">450 (11.5%)</text>
 <rect x="430" y="184" width="14" height="14" fill="#FF9F0A" rx="3"/>
 <text x="450" y="195" font-size="13" font-weight="500" fill="#111827">6–12 months</text>
-<text x="450" y="211" font-size="11" fill="#6b7280">707 (18.2%)</text>
+<text x="450" y="211" font-size="11" fill="#6b7280">714 (18.3%)</text>
 <rect x="430" y="236" width="14" height="14" fill="#FF6363" rx="3"/>
 <text x="450" y="247" font-size="13" font-weight="500" fill="#111827">&gt;1 year</text>
-<text x="450" y="263" font-size="11" fill="#6b7280">1,499 (38.5%)</text>
+<text x="450" y="263" font-size="11" fill="#6b7280">1,497 (38.3%)</text>
 <rect x="430" y="288" width="14" height="14" fill="#e5e7eb" rx="3"/>
 <text x="450" y="299" font-size="13" font-weight="500" fill="#111827">Unknown</text>
 <text x="450" y="315" font-size="11" fill="#6b7280">4 (0.1%)</text>

@@ -24,14 +24,14 @@
 <text x="114" y="104.0" text-anchor="end" font-size="11" fill="#111827">date-fns</text>
 <text x="377.1" y="104.0" font-size="11" fill="#6b7280">146</text>
 <rect x="120" y="114.0" width="181.3" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
-<text x="114" y="126.0" text-anchor="end" font-size="11" fill="#111827">run-applescript</text>
+<text x="114" y="126.0" text-anchor="end" font-size="11" fill="#111827">react</text>
 <text x="306.3" y="126.0" font-size="11" fill="#6b7280">105</text>
-<rect x="120" y="136.0" width="179.6" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
-<text x="114" y="148.0" text-anchor="end" font-size="11" fill="#111827">react</text>
-<text x="304.6" y="148.0" font-size="11" fill="#6b7280">104</text>
-<rect x="120" y="158.0" width="155.4" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
+<rect x="120" y="136.0" width="181.3" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
+<text x="114" y="148.0" text-anchor="end" font-size="11" fill="#111827">run-applescript</text>
+<text x="306.3" y="148.0" font-size="11" fill="#6b7280">105</text>
+<rect x="120" y="158.0" width="157.2" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
 <text x="114" y="170.0" text-anchor="end" font-size="11" fill="#111827">zod</text>
-<text x="280.4" y="170.0" font-size="11" fill="#6b7280">90</text>
+<text x="282.2" y="170.0" font-size="11" fill="#6b7280">91</text>
 <rect x="120" y="180.0" width="139.9" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
 <text x="114" y="192.0" text-anchor="end" font-size="11" fill="#111827">lodash</text>
 <text x="264.9" y="192.0" font-size="11" fill="#6b7280">81</text>

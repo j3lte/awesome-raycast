@@ -6,17 +6,17 @@
 <line x1="120" y1="375" x2="740" y2="375" stroke="#e5e7eb" stroke-width="1"/>
 <line x1="120.0" y1="45" x2="120.0" y2="375" stroke="#f3f4f6" stroke-width="1"/>
 <text x="120.0" y="391.0" text-anchor="middle" font-size="11" fill="#6b7280">0</text>
-<line x1="274.9" y1="45" x2="274.9" y2="375" stroke="#f3f4f6" stroke-width="1"/>
-<text x="274.9" y="391.0" text-anchor="middle" font-size="11" fill="#6b7280">411</text>
-<line x1="430.2" y1="45" x2="430.2" y2="375" stroke="#f3f4f6" stroke-width="1"/>
-<text x="430.2" y="391.0" text-anchor="middle" font-size="11" fill="#6b7280">823</text>
-<line x1="585.1" y1="45" x2="585.1" y2="375" stroke="#f3f4f6" stroke-width="1"/>
-<text x="585.1" y="391.0" text-anchor="middle" font-size="11" fill="#6b7280">1234</text>
+<line x1="275.0" y1="45" x2="275.0" y2="375" stroke="#f3f4f6" stroke-width="1"/>
+<text x="275.0" y="391.0" text-anchor="middle" font-size="11" fill="#6b7280">411</text>
+<line x1="430.0" y1="45" x2="430.0" y2="375" stroke="#f3f4f6" stroke-width="1"/>
+<text x="430.0" y="391.0" text-anchor="middle" font-size="11" fill="#6b7280">822</text>
+<line x1="585.0" y1="45" x2="585.0" y2="375" stroke="#f3f4f6" stroke-width="1"/>
+<text x="585.0" y="391.0" text-anchor="middle" font-size="11" fill="#6b7280">1233</text>
 <line x1="740.0" y1="45" x2="740.0" y2="375" stroke="#f3f4f6" stroke-width="1"/>
-<text x="740.0" y="391.0" text-anchor="middle" font-size="11" fill="#6b7280">1645</text>
+<text x="740.0" y="391.0" text-anchor="middle" font-size="11" fill="#6b7280">1644</text>
 <rect x="120" y="50.8" width="620.0" height="16" fill="#FF6363" rx="3" opacity="0.85"/>
 <text x="114" y="62.8" text-anchor="end" font-size="11" fill="#111827">1.104.25</text>
-<text x="745.0" y="62.8" font-size="11" fill="#6b7280">1645</text>
+<text x="745.0" y="62.8" font-size="11" fill="#6b7280">1644</text>
 <rect x="120" y="78.3" width="62.6" height="16" fill="#FF6363" rx="3" opacity="0.85"/>
 <text x="114" y="90.3" text-anchor="end" font-size="11" fill="#111827">1.85.2</text>
 <text x="187.6" y="90.3" font-size="11" fill="#6b7280">166</text>
@@ -44,9 +44,9 @@
 <rect x="120" y="298.3" width="14.3" height="16" fill="#FF6363" rx="3" opacity="0.85"/>
 <text x="114" y="310.3" text-anchor="end" font-size="11" fill="#111827">2.9.0</text>
 <text x="139.3" y="310.3" font-size="11" fill="#6b7280">38</text>
-<rect x="120" y="325.8" width="13.9" height="16" fill="#FF6363" rx="3" opacity="0.85"/>
+<rect x="120" y="325.8" width="14.0" height="16" fill="#FF6363" rx="3" opacity="0.85"/>
 <text x="114" y="337.8" text-anchor="end" font-size="11" fill="#111827">2.10.1</text>
-<text x="138.9" y="337.8" font-size="11" fill="#6b7280">37</text>
+<text x="139.0" y="337.8" font-size="11" fill="#6b7280">37</text>
 <rect x="120" y="353.3" width="13.6" height="16" fill="#FF6363" rx="3" opacity="0.85"/>
 <text x="114" y="365.3" text-anchor="end" font-size="11" fill="#111827">2.18.1</text>
 <text x="138.6" y="365.3" font-size="11" fill="#6b7280">36</text>

@@ -1,6 +1,6 @@
 # Media
 
-![Last update](../graphics/update-time-a70ee42cb6da6d12.svg) — [← awesome-raycast](https://github.com/j3lte/awesome-raycast)
+![Last update](../graphics/update-time-2e313596533cbc5c.svg) — [← awesome-raycast](https://github.com/j3lte/awesome-raycast)
 
 - **[7TV Emotes Search](https://raycast.com/nakama/seventv-search)** - Search 7TV, BetterTTV and FrankerFaceZ emotes, browse channel and creator emotes, and copy or paste them as GIF or PNG. [`@nakama`](https://raycast.com/nakama) [`issues`](https://github.com/raycast/extensions/issues?q=sort:updated-desc+state:open+label:%22extension:+seventv-search%22)/[`PR`](https://github.com/raycast/extensions/pulls?q=sort:updated-desc+is:pr+is:open+label:%22extension:+seventv-search%22) [`code`](https://github.com/raycast/extensions/tree/main/extensions/seventv-search) `api@1.104.25` `+Windows` `Last updated: 2026-10-31`
 - **[After Effects Render](https://raycast.com/vigs/after-effects-render)** - Render comps or the render queue with your installed After Effects in the background, then follow progress and stop renders. [`@vigs`](https://raycast.com/vigs) [`issues`](https://github.com/raycast/extensions/issues?q=sort:updated-desc+state:open+label:%22extension:+after-effects-render%22)/[`PR`](https://github.com/raycast/extensions/pulls?q=sort:updated-desc+is:pr+is:open+label:%22extension:+after-effects-render%22) [`code`](https://github.com/raycast/extensions/tree/main/extensions/after-effects-render) `api@2.15.1` `utils@2.3.3` `Last updated: 2026-12-07`

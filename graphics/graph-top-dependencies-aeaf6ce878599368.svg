@@ -23,15 +23,15 @@
 <rect x="120" y="92.0" width="252.8" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
 <text x="114" y="104.0" text-anchor="end" font-size="11" fill="#111827">date-fns</text>
 <text x="377.8" y="104.0" font-size="11" fill="#6b7280">146</text>
-<rect x="120" y="114.0" width="180.1" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
+<rect x="120" y="114.0" width="185.3" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
 <text x="114" y="126.0" text-anchor="end" font-size="11" fill="#111827">react</text>
-<text x="305.1" y="126.0" font-size="11" fill="#6b7280">104</text>
+<text x="310.3" y="126.0" font-size="11" fill="#6b7280">107</text>
 <rect x="120" y="136.0" width="180.1" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
 <text x="114" y="148.0" text-anchor="end" font-size="11" fill="#111827">run-applescript</text>
 <text x="305.1" y="148.0" font-size="11" fill="#6b7280">104</text>
-<rect x="120" y="158.0" width="157.6" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
+<rect x="120" y="158.0" width="159.3" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
 <text x="114" y="170.0" text-anchor="end" font-size="11" fill="#111827">zod</text>
-<text x="282.6" y="170.0" font-size="11" fill="#6b7280">91</text>
+<text x="284.3" y="170.0" font-size="11" fill="#6b7280">92</text>
 <rect x="120" y="180.0" width="140.3" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
 <text x="114" y="192.0" text-anchor="end" font-size="11" fill="#111827">lodash</text>
 <text x="265.3" y="192.0" font-size="11" fill="#6b7280">81</text>
@@ -50,9 +50,9 @@
 <rect x="120" y="290.0" width="86.6" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
 <text x="114" y="302.0" text-anchor="end" font-size="11" fill="#111827">uuid</text>
 <text x="211.6" y="302.0" font-size="11" fill="#6b7280">50</text>
-<rect x="120" y="312.0" width="76.2" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
+<rect x="120" y="312.0" width="77.9" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
 <text x="114" y="324.0" text-anchor="end" font-size="11" fill="#111827">node-html-markdown</text>
-<text x="201.2" y="324.0" font-size="11" fill="#6b7280">44</text>
+<text x="202.9" y="324.0" font-size="11" fill="#6b7280">45</text>
 <rect x="120" y="334.0" width="76.2" height="16" fill="#4F8EF7" rx="3" opacity="0.85"/>
 <text x="114" y="346.0" text-anchor="end" font-size="11" fill="#111827">cross-fetch</text>
 <text x="201.2" y="346.0" font-size="11" fill="#6b7280">44</text>

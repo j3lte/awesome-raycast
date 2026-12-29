@@ -2,43 +2,43 @@
 <defs><style>text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }</style></defs>
 <rect width="800" height="4968" fill="#ffffff" rx="12"/>
 <text x="400" y="26" text-anchor="middle" font-size="15" font-weight="600" fill="#111827">@raycast/api Version Distribution</text>
-<text x="400" y="44" text-anchor="middle" font-size="11" fill="#6b7280">newest at top · 3,946 total extensions</text>
+<text x="400" y="44" text-anchor="middle" font-size="11" fill="#6b7280">newest at top · 3,988 total extensions</text>
 <line x1="90" y1="58" x2="90" y2="4918" stroke="#e5e7eb" stroke-width="1"/>
 <line x1="90" y1="4918" x2="660" y2="4918" stroke="#e5e7eb" stroke-width="1"/>
 <line x1="90.0" y1="58" x2="90.0" y2="4918" stroke="#f3f4f6" stroke-width="1"/>
 <text x="90.0" y="4934.0" text-anchor="middle" font-size="11" fill="#6b7280">0</text>
-<line x1="232.7" y1="58" x2="232.7" y2="4918" stroke="#f3f4f6" stroke-width="1"/>
-<text x="232.7" y="4934.0" text-anchor="middle" font-size="11" fill="#6b7280">411</text>
-<line x1="375.0" y1="58" x2="375.0" y2="4918" stroke="#f3f4f6" stroke-width="1"/>
-<text x="375.0" y="4934.0" text-anchor="middle" font-size="11" fill="#6b7280">821</text>
-<line x1="517.7" y1="58" x2="517.7" y2="4918" stroke="#f3f4f6" stroke-width="1"/>
-<text x="517.7" y="4934.0" text-anchor="middle" font-size="11" fill="#6b7280">1232</text>
+<line x1="232.6" y1="58" x2="232.6" y2="4918" stroke="#f3f4f6" stroke-width="1"/>
+<text x="232.6" y="4934.0" text-anchor="middle" font-size="11" fill="#6b7280">411</text>
+<line x1="375.2" y1="58" x2="375.2" y2="4918" stroke="#f3f4f6" stroke-width="1"/>
+<text x="375.2" y="4934.0" text-anchor="middle" font-size="11" fill="#6b7280">822</text>
+<line x1="517.4" y1="58" x2="517.4" y2="4918" stroke="#f3f4f6" stroke-width="1"/>
+<text x="517.4" y="4934.0" text-anchor="middle" font-size="11" fill="#6b7280">1232</text>
 <line x1="660.0" y1="58" x2="660.0" y2="4918" stroke="#f3f4f6" stroke-width="1"/>
-<text x="660.0" y="4934.0" text-anchor="middle" font-size="11" fill="#6b7280">1642</text>
-<rect x="90" y="61.5" width="14.6" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
+<text x="660.0" y="4934.0" text-anchor="middle" font-size="11" fill="#6b7280">1643</text>
+<rect x="90" y="61.5" width="28.4" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="72.0" text-anchor="end" font-size="10" fill="#111827">2.18.1</text>
-<text x="109.6" y="72.0" font-size="10" fill="#6b7280">42 (1.06%)</text>
+<text x="123.4" y="72.0" font-size="10" fill="#6b7280">82 (2.06%)</text>
 <rect x="90" y="81.5" width="6.2" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="92.0" text-anchor="end" font-size="10" fill="#111827">2.18.0</text>
-<text x="101.2" y="92.0" font-size="10" fill="#6b7280">18 (0.46%)</text>
-<rect x="90" y="101.5" width="11.5" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
+<text x="101.2" y="92.0" font-size="10" fill="#6b7280">18 (0.45%)</text>
+<rect x="90" y="101.5" width="12.5" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="112.0" text-anchor="end" font-size="10" fill="#111827">2.17.1</text>
-<text x="106.5" y="112.0" font-size="10" fill="#6b7280">33 (0.84%)</text>
+<text x="107.5" y="112.0" font-size="10" fill="#6b7280">36 (0.90%)</text>
 <rect x="90" y="121.5" width="0.3" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="132.0" text-anchor="end" font-size="10" fill="#111827">2.17.0</text>
 <text x="95.3" y="132.0" font-size="10" fill="#6b7280">1 (0.03%)</text>
-<rect x="90" y="141.5" width="24.6" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
+<rect x="90" y="141.5" width="25.3" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="152.0" text-anchor="end" font-size="10" fill="#111827">2.16.2</text>
-<text x="119.6" y="152.0" font-size="10" fill="#6b7280">71 (1.80%)</text>
-<rect x="90" y="161.5" width="18.1" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
+<text x="120.3" y="152.0" font-size="10" fill="#6b7280">73 (1.83%)</text>
+<rect x="90" y="161.5" width="18.0" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="172.0" text-anchor="end" font-size="10" fill="#111827">2.16.1</text>
-<text x="113.1" y="172.0" font-size="10" fill="#6b7280">52 (1.32%)</text>
-<rect x="90" y="181.5" width="18.1" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
+<text x="113.0" y="172.0" font-size="10" fill="#6b7280">52 (1.30%)</text>
+<rect x="90" y="181.5" width="18.0" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="192.0" text-anchor="end" font-size="10" fill="#111827">2.16.0</text>
-<text x="113.1" y="192.0" font-size="10" fill="#6b7280">52 (1.32%)</text>
-<rect x="90" y="201.5" width="16.3" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
+<text x="113.0" y="192.0" font-size="10" fill="#6b7280">52 (1.30%)</text>
+<rect x="90" y="201.5" width="16.0" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="212.0" text-anchor="end" font-size="10" fill="#111827">2.15.1</text>
-<text x="111.3" y="212.0" font-size="10" fill="#6b7280">47 (1.19%)</text>
+<text x="111.0" y="212.0" font-size="10" fill="#6b7280">46 (1.15%)</text>
 <rect x="90" y="221.5" width="4.2" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="232.0" text-anchor="end" font-size="10" fill="#111827">2.15.0</text>
 <text x="99.2" y="232.0" font-size="10" fill="#6b7280">12 (0.30%)</text>
@@ -48,42 +48,42 @@
 <rect x="90" y="261.5" width="2.8" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="272.0" text-anchor="end" font-size="10" fill="#111827">2.14.0</text>
 <text x="97.8" y="272.0" font-size="10" fill="#6b7280">8 (0.20%)</text>
-<rect x="90" y="281.5" width="54.5" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
+<rect x="90" y="281.5" width="54.1" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="292.0" text-anchor="end" font-size="10" fill="#111827">2.13.1</text>
-<text x="149.5" y="292.0" font-size="10" fill="#6b7280">157 (3.98%)</text>
+<text x="149.1" y="292.0" font-size="10" fill="#6b7280">156 (3.91%)</text>
 <rect x="90" y="301.5" width="1.4" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="312.0" text-anchor="end" font-size="10" fill="#111827">2.13.0</text>
 <text x="96.4" y="312.0" font-size="10" fill="#6b7280">4 (0.10%)</text>
-<rect x="90" y="321.5" width="10.1" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
+<rect x="90" y="321.5" width="9.7" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="332.0" text-anchor="end" font-size="10" fill="#111827">2.12.1</text>
-<text x="105.1" y="332.0" font-size="10" fill="#6b7280">29 (0.73%)</text>
+<text x="104.7" y="332.0" font-size="10" fill="#6b7280">28 (0.70%)</text>
 <rect x="90" y="341.5" width="1.4" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="352.0" text-anchor="end" font-size="10" fill="#111827">2.12.0</text>
 <text x="96.4" y="352.0" font-size="10" fill="#6b7280">4 (0.10%)</text>
 <rect x="90" y="361.5" width="16.3" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="372.0" text-anchor="end" font-size="10" fill="#111827">2.11.1</text>
-<text x="111.3" y="372.0" font-size="10" fill="#6b7280">47 (1.19%)</text>
+<text x="111.3" y="372.0" font-size="10" fill="#6b7280">47 (1.18%)</text>
 <rect x="90" y="381.5" width="1.0" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="392.0" text-anchor="end" font-size="10" fill="#111827">2.11.0</text>
 <text x="96.0" y="392.0" font-size="10" fill="#6b7280">3 (0.08%)</text>
 <rect x="90" y="401.5" width="12.8" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="412.0" text-anchor="end" font-size="10" fill="#111827">2.10.1</text>
-<text x="107.8" y="412.0" font-size="10" fill="#6b7280">37 (0.94%)</text>
+<text x="107.8" y="412.0" font-size="10" fill="#6b7280">37 (0.93%)</text>
 <rect x="90" y="421.5" width="0.7" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="432.0" text-anchor="end" font-size="10" fill="#111827">2.10.0</text>
 <text x="95.7" y="432.0" font-size="10" fill="#6b7280">2 (0.05%)</text>
 <rect x="90" y="441.5" width="13.2" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="452.0" text-anchor="end" font-size="10" fill="#111827">2.9.0</text>
-<text x="108.2" y="452.0" font-size="10" fill="#6b7280">38 (0.96%)</text>
+<text x="108.2" y="452.0" font-size="10" fill="#6b7280">38 (0.95%)</text>
 <rect x="90" y="461.5" width="9.7" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="472.0" text-anchor="end" font-size="10" fill="#111827">2.8.2</text>
-<text x="104.7" y="472.0" font-size="10" fill="#6b7280">28 (0.71%)</text>
+<text x="104.7" y="472.0" font-size="10" fill="#6b7280">28 (0.70%)</text>
 <rect x="90" y="481.5" width="3.5" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="492.0" text-anchor="end" font-size="10" fill="#111827">2.8.0</text>
 <text x="98.5" y="492.0" font-size="10" fill="#6b7280">10 (0.25%)</text>
 <rect x="90" y="501.5" width="14.2" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="512.0" text-anchor="end" font-size="10" fill="#111827">2.7.3</text>
-<text x="109.2" y="512.0" font-size="10" fill="#6b7280">41 (1.04%)</text>
+<text x="109.2" y="512.0" font-size="10" fill="#6b7280">41 (1.03%)</text>
 <rect x="90" y="521.5" width="1.4" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="532.0" text-anchor="end" font-size="10" fill="#111827">2.7.2</text>
 <text x="96.4" y="532.0" font-size="10" fill="#6b7280">4 (0.10%)</text>
@@ -114,9 +114,9 @@
 <rect x="90" y="701.5" width="2.4" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="712.0" text-anchor="end" font-size="10" fill="#111827">2.5.1</text>
 <text x="97.4" y="712.0" font-size="10" fill="#6b7280">7 (0.18%)</text>
-<rect x="90" y="721.5" width="2.4" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
+<rect x="90" y="721.5" width="2.1" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="732.0" text-anchor="end" font-size="10" fill="#111827">2.5.0</text>
-<text x="97.4" y="732.0" font-size="10" fill="#6b7280">7 (0.18%)</text>
+<text x="97.1" y="732.0" font-size="10" fill="#6b7280">6 (0.15%)</text>
 <rect x="90" y="741.5" width="8.7" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="752.0" text-anchor="end" font-size="10" fill="#111827">2.4.1</text>
 <text x="103.7" y="752.0" font-size="10" fill="#6b7280">25 (0.63%)</text>
@@ -152,7 +152,7 @@
 <text x="95.3" y="952.0" font-size="10" fill="#6b7280">1 (0.03%)</text>
 <rect x="90" y="961.5" width="570.0" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="972.0" text-anchor="end" font-size="10" fill="#111827">1.104.25</text>
-<text x="665.0" y="972.0" font-size="10" fill="#6b7280">1642 (41.61%)</text>
+<text x="665.0" y="972.0" font-size="10" fill="#6b7280">1643 (41.20%)</text>
 <rect x="90" y="981.5" width="3.5" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="992.0" text-anchor="end" font-size="10" fill="#111827">1.104.24</text>
 <text x="98.5" y="992.0" font-size="10" fill="#6b7280">10 (0.25%)</text>
@@ -168,9 +168,9 @@
 <rect x="90" y="1061.5" width="2.8" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="1072.0" text-anchor="end" font-size="10" fill="#111827">1.104.20</text>
 <text x="97.8" y="1072.0" font-size="10" fill="#6b7280">8 (0.20%)</text>
-<rect x="90" y="1081.5" width="8.3" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
+<rect x="90" y="1081.5" width="8.7" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="1092.0" text-anchor="end" font-size="10" fill="#111827">1.104.19</text>
-<text x="103.3" y="1092.0" font-size="10" fill="#6b7280">24 (0.61%)</text>
+<text x="103.7" y="1092.0" font-size="10" fill="#6b7280">25 (0.63%)</text>
 <rect x="90" y="1101.5" width="1.0" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="1112.0" text-anchor="end" font-size="10" fill="#111827">1.104.18</text>
 <text x="96.0" y="1112.0" font-size="10" fill="#6b7280">3 (0.08%)</text>
@@ -182,7 +182,7 @@
 <text x="96.4" y="1152.0" font-size="10" fill="#6b7280">4 (0.10%)</text>
 <rect x="90" y="1161.5" width="9.0" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="1172.0" text-anchor="end" font-size="10" fill="#111827">1.104.15</text>
-<text x="104.0" y="1172.0" font-size="10" fill="#6b7280">26 (0.66%)</text>
+<text x="104.0" y="1172.0" font-size="10" fill="#6b7280">26 (0.65%)</text>
 <rect x="90" y="1181.5" width="1.0" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="1192.0" text-anchor="end" font-size="10" fill="#111827">1.104.13</text>
 <text x="96.0" y="1192.0" font-size="10" fill="#6b7280">3 (0.08%)</text>
@@ -191,7 +191,7 @@
 <text x="100.2" y="1212.0" font-size="10" fill="#6b7280">15 (0.38%)</text>
 <rect x="90" y="1221.5" width="6.2" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="1232.0" text-anchor="end" font-size="10" fill="#111827">1.104.11</text>
-<text x="101.2" y="1232.0" font-size="10" fill="#6b7280">18 (0.46%)</text>
+<text x="101.2" y="1232.0" font-size="10" fill="#6b7280">18 (0.45%)</text>
 <rect x="90" y="1241.5" width="3.8" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="1252.0" text-anchor="end" font-size="10" fill="#111827">1.104.10</text>
 <text x="98.8" y="1252.0" font-size="10" fill="#6b7280">11 (0.28%)</text>
@@ -291,9 +291,9 @@
 <rect x="90" y="1881.5" width="0.3" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="1892.0" text-anchor="end" font-size="10" fill="#111827">1.86.1</text>
 <text x="95.3" y="1892.0" font-size="10" fill="#6b7280">1 (0.03%)</text>
-<rect x="90" y="1901.5" width="57.3" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
+<rect x="90" y="1901.5" width="57.2" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="1912.0" text-anchor="end" font-size="10" fill="#111827">1.85.2</text>
-<text x="152.3" y="1912.0" font-size="10" fill="#6b7280">165 (4.18%)</text>
+<text x="152.2" y="1912.0" font-size="10" fill="#6b7280">165 (4.14%)</text>
 <rect x="90" y="1921.5" width="2.1" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="1932.0" text-anchor="end" font-size="10" fill="#111827">1.85.1</text>
 <text x="97.1" y="1932.0" font-size="10" fill="#6b7280">6 (0.15%)</text>
@@ -342,15 +342,15 @@
 <rect x="90" y="2221.5" width="9.4" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="2232.0" text-anchor="end" font-size="10" fill="#111827">1.81.2</text>
 <text x="104.4" y="2232.0" font-size="10" fill="#6b7280">27 (0.68%)</text>
-<rect x="90" y="2241.5" width="2.8" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
+<rect x="90" y="2241.5" width="2.4" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="2252.0" text-anchor="end" font-size="10" fill="#111827">1.81.0</text>
-<text x="97.8" y="2252.0" font-size="10" fill="#6b7280">8 (0.20%)</text>
+<text x="97.4" y="2252.0" font-size="10" fill="#6b7280">7 (0.18%)</text>
 <rect x="90" y="2261.5" width="5.6" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="2272.0" text-anchor="end" font-size="10" fill="#111827">1.80.0</text>
-<text x="100.6" y="2272.0" font-size="10" fill="#6b7280">16 (0.41%)</text>
+<text x="100.6" y="2272.0" font-size="10" fill="#6b7280">16 (0.40%)</text>
 <rect x="90" y="2281.5" width="6.9" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="2292.0" text-anchor="end" font-size="10" fill="#111827">1.79.1</text>
-<text x="101.9" y="2292.0" font-size="10" fill="#6b7280">20 (0.51%)</text>
+<text x="101.9" y="2292.0" font-size="10" fill="#6b7280">20 (0.50%)</text>
 <rect x="90" y="2301.5" width="0.7" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="2312.0" text-anchor="end" font-size="10" fill="#111827">1.79.0</text>
 <text x="95.7" y="2312.0" font-size="10" fill="#6b7280">2 (0.05%)</text>
@@ -398,7 +398,7 @@
 <text x="97.1" y="2592.0" font-size="10" fill="#6b7280">6 (0.15%)</text>
 <rect x="90" y="2601.5" width="7.6" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="2612.0" text-anchor="end" font-size="10" fill="#111827">1.72.1</text>
-<text x="102.6" y="2612.0" font-size="10" fill="#6b7280">22 (0.56%)</text>
+<text x="102.6" y="2612.0" font-size="10" fill="#6b7280">22 (0.55%)</text>
 <rect x="90" y="2621.5" width="0.3" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="2632.0" text-anchor="end" font-size="10" fill="#111827">1.72.0</text>
 <text x="95.3" y="2632.0" font-size="10" fill="#6b7280">1 (0.03%)</text>
@@ -410,7 +410,7 @@
 <text x="96.7" y="2672.0" font-size="10" fill="#6b7280">5 (0.13%)</text>
 <rect x="90" y="2681.5" width="5.6" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="2692.0" text-anchor="end" font-size="10" fill="#111827">1.70.3</text>
-<text x="100.6" y="2692.0" font-size="10" fill="#6b7280">16 (0.41%)</text>
+<text x="100.6" y="2692.0" font-size="10" fill="#6b7280">16 (0.40%)</text>
 <rect x="90" y="2701.5" width="2.1" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="2712.0" text-anchor="end" font-size="10" fill="#111827">1.70.2</text>
 <text x="97.1" y="2712.0" font-size="10" fill="#6b7280">6 (0.15%)</text>
@@ -434,7 +434,7 @@
 <text x="96.0" y="2832.0" font-size="10" fill="#6b7280">3 (0.08%)</text>
 <rect x="90" y="2841.5" width="6.9" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="2852.0" text-anchor="end" font-size="10" fill="#111827">1.67.1</text>
-<text x="101.9" y="2852.0" font-size="10" fill="#6b7280">20 (0.51%)</text>
+<text x="101.9" y="2852.0" font-size="10" fill="#6b7280">20 (0.50%)</text>
 <rect x="90" y="2861.5" width="0.3" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="2872.0" text-anchor="end" font-size="10" fill="#111827">1.67.0</text>
 <text x="95.3" y="2872.0" font-size="10" fill="#6b7280">1 (0.03%)</text>
@@ -515,7 +515,7 @@
 <text x="96.7" y="3372.0" font-size="10" fill="#6b7280">5 (0.13%)</text>
 <rect x="90" y="3381.5" width="5.6" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="3392.0" text-anchor="end" font-size="10" fill="#111827">1.55.2</text>
-<text x="100.6" y="3392.0" font-size="10" fill="#6b7280">16 (0.41%)</text>
+<text x="100.6" y="3392.0" font-size="10" fill="#6b7280">16 (0.40%)</text>
 <rect x="90" y="3401.5" width="1.7" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="3412.0" text-anchor="end" font-size="10" fill="#111827">1.55.1</text>
 <text x="96.7" y="3412.0" font-size="10" fill="#6b7280">5 (0.13%)</text>
@@ -575,7 +575,7 @@
 <text x="95.7" y="3772.0" font-size="10" fill="#6b7280">2 (0.05%)</text>
 <rect x="90" y="3781.5" width="6.2" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="3792.0" text-anchor="end" font-size="10" fill="#111827">1.48.9</text>
-<text x="101.2" y="3792.0" font-size="10" fill="#6b7280">18 (0.46%)</text>
+<text x="101.2" y="3792.0" font-size="10" fill="#6b7280">18 (0.45%)</text>
 <rect x="90" y="3801.5" width="3.1" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="3812.0" text-anchor="end" font-size="10" fill="#111827">1.48.8</text>
 <text x="98.1" y="3812.0" font-size="10" fill="#6b7280">9 (0.23%)</text>
@@ -596,7 +596,7 @@
 <text x="95.3" y="3912.0" font-size="10" fill="#6b7280">1 (0.03%)</text>
 <rect x="90" y="3921.5" width="7.6" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="3932.0" text-anchor="end" font-size="10" fill="#111827">1.47.3</text>
-<text x="102.6" y="3932.0" font-size="10" fill="#6b7280">22 (0.56%)</text>
+<text x="102.6" y="3932.0" font-size="10" fill="#6b7280">22 (0.55%)</text>
 <rect x="90" y="3941.5" width="1.4" height="13" fill="#4F8EF7" rx="2" opacity="0.85"/>
 <text x="84" y="3952.0" text-anchor="end" font-size="10" fill="#111827">1.47.2</text>
 <text x="96.4" y="3952.0" font-size="10" fill="#6b7280">4 (0.10%)</text>

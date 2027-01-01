@@ -1,6 +1,6 @@
 # Finance
 
-![Last update](../graphics/update-time-9cc2b8a57b7bf5ff.svg) — [← awesome-raycast](https://github.com/j3lte/awesome-raycast)
+![Last update](../graphics/update-time-30bd84c444a3e3dd.svg) — [← awesome-raycast](https://github.com/j3lte/awesome-raycast)
 
 - **[86HC Hong Kong Company KYB](https://raycast.com/86hc/86hc-hk-company)** - Search 3.94M+ Hong Kong companies, verify 8-digit BRN/UBI for IRS Form W-8BEN-E, and check Form NAR1 annual return deadlines via 86hc.com. [`@86hc`](https://raycast.com/86hc) [`issues`](https://github.com/raycast/extensions/issues?q=sort:updated-desc+state:open+label:%22extension:+86hc-hk-company%22)/[`PR`](https://github.com/raycast/extensions/pulls?q=sort:updated-desc+is:pr+is:open+label:%22extension:+86hc-hk-company%22) [`code`](https://github.com/raycast/extensions/tree/main/extensions/86hc-hk-company) `api@2.18.1` `utils@2.3.3` `+Windows` `Last updated: 2026-12-28`
 - **[Adjacent](https://raycast.com/Lucas-Kohorst/adjacent)** - Browse and search prediction markets, indices and rates on Adjacent, read market news and see live index levels in the menu bar. [`@Lucas-Kohorst`](https://raycast.com/Lucas-Kohorst) [`issues`](https://github.com/raycast/extensions/issues?q=sort:updated-desc+state:open+label:%22extension:+adjacent%22)/[`PR`](https://github.com/raycast/extensions/pulls?q=sort:updated-desc+is:pr+is:open+label:%22extension:+adjacent%22) [`code`](https://github.com/raycast/extensions/tree/main/extensions/adjacent) `api@1.104.25` `utils@2.3.0` `ai-tools` `Last updated: 2026-09-07`

@@ -345,5 +345,6 @@
   {"timestamp":1798508278416,"packages":3988,"authors":2688,"contributors":1463,"onlyContributors":1085,"noPlatformSelected":1139,"macOnly":1683,"withWindows":1166,"windowsOnly":51},
   {"timestamp":1798594027959,"packages":3989,"authors":2691,"contributors":1465,"onlyContributors":1087,"noPlatformSelected":1131,"macOnly":1684,"withWindows":1174,"windowsOnly":51},
   {"timestamp":1798680436017,"packages":4004,"authors":2703,"contributors":1465,"onlyContributors":1085,"noPlatformSelected":1130,"macOnly":1694,"withWindows":1180,"windowsOnly":52},
-  {"timestamp":1798766832825,"packages":4005,"authors":2704,"contributors":1467,"onlyContributors":1086,"noPlatformSelected":1130,"macOnly":1694,"withWindows":1181,"windowsOnly":52}
+  {"timestamp":1798766832825,"packages":4005,"authors":2704,"contributors":1467,"onlyContributors":1086,"noPlatformSelected":1130,"macOnly":1694,"withWindows":1181,"windowsOnly":52},
+  {"timestamp":1798853225923,"packages":4012,"authors":2708,"contributors":1469,"onlyContributors":1088,"noPlatformSelected":1124,"macOnly":1696,"withWindows":1192,"windowsOnly":52}
 ]
